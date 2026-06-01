@@ -5,20 +5,16 @@
 #include <climits>
 #include <algorithm>
 #include <windows.h>
-#include <string>  // Добавляем для работы со строками
+#include <string>  
 
 using namespace std;
 
 const long long INF = 1e18;
 
-// Отключаем макрос max из windows.h
 #ifdef max
 #undef max
 #endif
 
-// ============================================================
-// ФУНКЦИЯ ДЛЯ ВВОДА ДАННЫХ О ВЫПОЛНИТЕЛЕ
-// ============================================================
 void inputAuthorInfo() {
     string fullName;
     string group;
@@ -28,7 +24,7 @@ void inputAuthorInfo() {
     cout << "Группа:020303-АИСа-о25 " << group << endl;
     cout << "========================================\n\n";
 
-    system("pause");  // Чтобы пользователь увидел свои данные
+    system("pause");
 }
 
 // СПОСОБ А: через массивы
@@ -256,9 +252,8 @@ void solveMethodC() {
     }
 }
 
-// ============================================================
-// Функция ввода данных
-// ============================================================
+
+
 void readInput(int& N, vector<int>& boss, vector<vector<pair<vector<int>, int>>>& options) {
     cout << "Введите количество чиновников N: ";
     cin >> N;
@@ -298,9 +293,6 @@ void readInput(int& N, vector<int>& boss, vector<vector<pair<vector<int>, int>>>
     }
 }
 
-// ============================================================
-// Подготовка данных для каждого способа
-// ============================================================
 void prepareForMethodA(const vector<int>& boss, const vector<vector<pair<vector<int>, int>>>& options, int N) {
     NA = N;
     for (int i = 1; i <= N; i++) {
@@ -372,14 +364,11 @@ void prepareForMethodC(const vector<int>& boss, const vector<vector<pair<vector<
     bossC = boss;
 }
 
-// ============================================================
-// ГЛАВНАЯ ФУНКЦИЯ
-// ============================================================
 int main() {
     SetConsoleCP(1251);
     SetConsoleOutputCP(1251);
 
-    // ВВОД ИНФОРМАЦИИ О ВЫПОЛНИТЕЛЕ
+
     inputAuthorInfo();
 
     cout << "========================================\n";
